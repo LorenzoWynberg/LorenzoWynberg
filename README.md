@@ -11,6 +11,7 @@ Senior engineer in Costa Rica, building software since 2012. I like finding out 
 
 **Open source**
 
+- **Bitcoin & Lightning**: reviewing and testing [Bitcoin Core](https://github.com/bitcoin/bitcoin/pulls?q=commenter%3ALorenzoWynberg) pull requests, and contributing to Lightning Labs' L402 tools ([lnget](https://github.com/lightninglabs/lnget/pulls?q=author%3ALorenzoWynberg), [aperture](https://github.com/lightninglabs/aperture)).
 - [orchestration-skills](https://github.com/trinity-ai-labs/orchestration-skills): the dev pipeline for Claude Code and Codex, from idea to issue to parallel worktree execution.
 - [laravel-to-i18next](https://github.com/LorenzoWynberg/laravel-to-i18next): Laravel translations as i18next JSON for React and React Native.
 

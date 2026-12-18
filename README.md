@@ -1,11 +1,11 @@
 ### Hi, I'm Lorenzo
 
-Senior engineer in Costa Rica, building software since 2012. I like finding out how things actually work, then building them properly.
+Staff / principal engineer in Costa Rica, building software since 2012. I like finding out how things actually work, then building them properly.
 
 **What I'm building**
 
 - **[Trinity](https://www.trinityailabs.com)**: an agentic development environment. It plans a project into stories and runs coding agents in parallel git worktrees, with cross-provider review, merging only on green CI. I write about building it on the [Trinity blog](https://www.trinityailabs.com/blog).
-- **Ozner Audio**: a semi-modular synth and effects suite in C++/JUCE, with the DSP written from scratch.
+- **[Ozner Audio](https://ozneraudio.com)**: a semi-modular synth and effects suite in C++/JUCE, built by directing AI agents.
 - **[Kuentas Online](https://kuentas.online)**: end-to-end-encrypted, offline-first bookkeeping for small businesses in Latin America, Spain and Portugal.
 - **Mandados**: an errand and delivery platform with automatic dispatch (Laravel, PostGIS, React Native).
 
